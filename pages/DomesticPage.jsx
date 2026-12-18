@@ -52,6 +52,10 @@ export default function DomesticPage() {
         {
             title: 'Extractos 2026',
             url: 'https://drive.google.com/drive/folders/16Naj7AnyDiy-uJtEd2lD3yWBxMJU2qkR'
+        },
+        {
+            title: "Informe Económico",
+            url: "https://drive.google.com/drive/folders/1SEHoecnmTTKnAiEfqlUmC9YeXt1IVlar"
         }
     ];
     return (
